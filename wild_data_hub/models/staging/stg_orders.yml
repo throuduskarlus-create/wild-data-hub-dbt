@@ -11,4 +11,4 @@ models:
       - name: order_date
         description: "Date de la commande"
       - name: status
-        description: "Statut : returned, completed, return_pending"
+        description: "{{ doc('order_status') }}"

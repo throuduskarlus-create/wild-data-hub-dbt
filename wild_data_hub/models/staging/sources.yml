@@ -1,12 +1,14 @@
-# models/staging/sources.yml
-
 version: 2
 
 sources:
-  - name: jaffle              # ← Nom logique que VOUS choisissez (utilisé dans source())
-    project: data-quest-karl # ← GCP project ID
-    dataset: jaffle_raw       # ← Le dataset BigQuery où sont vos tables brutes
+  - name: jaffle
+    description: "Tables brutes Jaffle Shop dans jaffle_raw. Ne jamais modifier directement."
+    project: data-quest-karl
+    dataset: jaffle_raw
     tables:
-      - name: raw_customers   # ← Nom exact de la table dans BigQuery
+      - name: raw_customers
+        description: "Clients bruts chargés via import CSV BigQuery."
       - name: raw_orders
+        description: "Commandes brutes. 20 lignes chargées via import CSV BigQuery."
       - name: raw_payments
+        description: "Paiements bruts associés aux commandes (montants en centimes)."
