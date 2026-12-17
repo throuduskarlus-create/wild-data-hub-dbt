@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+# Fichiers générés par dbt (recréés à chaque dbt run)
+target/
+dbt_packages/
+logs/
+
+# Fichiers personnels et secrets
+*.json
+.env
+.DS_Store
