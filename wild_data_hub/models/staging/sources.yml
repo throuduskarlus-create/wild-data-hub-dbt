@@ -1,0 +1,12 @@
+# models/staging/sources.yml
+
+version: 2
+
+sources:
+  - name: jaffle              # ← Nom logique que VOUS choisissez (utilisé dans source())
+    project: data-quest-karl # ← GCP project ID
+    dataset: jaffle_raw       # ← Le dataset BigQuery où sont vos tables brutes
+    tables:
+      - name: raw_customers   # ← Nom exact de la table dans BigQuery
+      - name: raw_orders
+      - name: raw_payments

@@ -1,0 +1,14 @@
+version: 2
+
+models:
+  - name: stg_orders
+    description: "Commandes nettoyées - une ligne par commande."
+    columns:
+      - name: order_id
+        description: "Identifiant unique de la commande (source : raw_orders.id)"
+      - name: customer_id
+        description: "Identifiant du client (source : raw_orders.user_id)"
+      - name: order_date
+        description: "Date de la commande"
+      - name: status
+        description: "Statut : returned, completed, return_pending"
